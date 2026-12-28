@@ -2,6 +2,8 @@
 
 > **Project type:** Self-initiated learning case study. All records are synthetic. No interviews, clients, real company data, or measured business impact are represented here.
 
+The [published case study site](https://retail-returns-case-study.onrender.com/) is built from these project files with MkDocs Material.
+
 ## Problem
 
 For this exercise, assume a retail store handles returns through a partly manual process. Staff may need to check policy, record the reason, decide where the item goes, and complete a refund or exchange. Missing information or unclear handoffs could make the experience inconsistent. This is a working hypothesis, not an observed store process.
