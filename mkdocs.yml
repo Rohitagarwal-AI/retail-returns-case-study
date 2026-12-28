@@ -1,0 +1,25 @@
+site_name: Retail Returns Process Case Study
+site_description: A self-initiated Business Analyst case study using synthetic data.
+site_url: https://retail-returns-case-study.onrender.com/
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+
+nav:
+  - Overview: index.md
+  - Business Requirements: BRD.md
+  - Process Maps: process_maps.md
+  - Gap Analysis: gap_analysis.md
+  - User Stories: user_stories.md
+  - Stakeholder Questions: stakeholder_questions.md
+  - SQL Analysis: analysis.sql
+
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
